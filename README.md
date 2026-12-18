@@ -5,6 +5,6 @@ Right now, I'm working on my first ever personal project! I'm trying to compare 
 
 Right now, I'm learning R and Python (and Git, which I wasn't expecting. lol), and I want to start learning some AI tools soon.
 
-If you need to get in touch, feel free to shoot me an email at josephott2003@gmail.com. Otherwise, it's nice to meet you! Stay frosty o7
+If you need to get in touch, feel free to shoot me an email at josephott2003@gmail.com, or you can message me on [LinkedIn](https://www.linkedin.com/in/joseph-ott2003/). Otherwise, it's nice to meet you! Stay frosty o7
 
 ~ J
